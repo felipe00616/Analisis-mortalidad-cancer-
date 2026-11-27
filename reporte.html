@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reporte - Mortalidad por Cáncer en Colombia</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+      background-color: #f4f6f9;
+      color: #1e293b;
+    }
+    .contenedor {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+    .nota {
+      background: #eef4ff;
+      border-left: 4px solid #2563eb;
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin-bottom: 24px;
+    }
+    .grafico {
+      margin-bottom: 28px;
+    }
+    .grafico img {
+      max-width: 100%;
+      height: auto;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      display: block;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Análisis de Mortalidad por Cáncer en Colombia</h1>
+    <p><strong>Conjunto de datos:</strong> <code>mortalidadcamamayccu.csv</code> (Datos Abiertos Colombia).</p>
+
+    <div class="nota">
+      <strong>Archivo interactivo:</strong> El archivo <code>Reporte cáncer.pbix</code> está disponible en esta carpeta para abrirlo y explorarlo en Power BI Desktop.
+    </div>
+
+    <div class="grafico">
+      <h2>1. Suma de Edad_Corregida por CAUSAS_667</h2>
+      <p>Comparación entre tumor maligno de la mama de la mujer y tumor maligno del cuello del útero.</p>
+      <img src="grafico_barras.png" alt="Gráfico de barras horizontales por CAUSAS_667" />
+    </div>
+
+    <div class="grafico">
+      <h2>2. Recuento de CAUSAS_667 por Grupo_SEG_SOcial</h2>
+      <p>Distribución de registros según régimen o grupo de seguridad social.</p>
+      <img src="grafico_columnas.png" alt="Gráfico de columnas por Grupo_SEG_SOcial" />
+    </div>
+
+    <div class="grafico">
+      <h2>3. Evolución anual por ANO y CAUSAS_667</h2>
+      <p>Comportamiento del recuento de casos a lo largo de los años registrados.</p>
+      <img src="grafico_lineas.png" alt="Gráfico de líneas por año" />
+    </div>
+  </div>
+</body>
+</html>
